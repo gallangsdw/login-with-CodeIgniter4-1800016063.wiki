@@ -327,7 +327,7 @@ $routes->setAutoRoute(true);
 $routes->get('/', 'Users::index');
 $routes->match(['get','post'],'register', 'Users::register');
 ```
-<img width="600" alt="users register awal" src="https://user-images.githubusercontent.com/62320260/86800929-b8243300-c09d-11ea-856f-b1ef17ec7af2.PNG">
+<img width="661" alt="router regis awal" src="https://user-images.githubusercontent.com/62320260/86803719-72b53500-c0a0-11ea-9394-6856327713cf.PNG">
 
 jika sudah sesuai maka kita coba buka http://localhost:8080/ maka hasilnya akan seperti ini
 

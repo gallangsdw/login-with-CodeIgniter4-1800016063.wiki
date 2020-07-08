@@ -848,6 +848,10 @@ hasilnya
 
 <img width="837" alt="conoth login" src="https://user-images.githubusercontent.com/62320260/86896944-f9195780-c130-11ea-9316-88b1f737e54b.PNG">
 
+jika login salah
+
+<img width="874" alt="kalo salah" src="https://user-images.githubusercontent.com/62320260/86917239-f168ab80-c14e-11ea-9ea3-a9eb25ed101d.PNG">
+
 <img width="900" alt="contoh session" src="https://user-images.githubusercontent.com/62320260/86896949-fae31b00-c130-11ea-9b90-cfdfb6e8f79f.PNG">
 
 <img width="857" alt="contoh profil" src="https://user-images.githubusercontent.com/62320260/86896947-f9b1ee00-c130-11ea-8432-dbbad22355eb.PNG">
